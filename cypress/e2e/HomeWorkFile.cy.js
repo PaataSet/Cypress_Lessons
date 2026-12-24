@@ -44,7 +44,7 @@ describe("template spec", () => {
 
   //    4. პაროლის შეცვლა
 
-  it("Change Password", () => {
+  it.only("Change Password", () => {
     cy.login("Paata", "Paata2026");
     cy.get(".side_account_list > :nth-child(4) > a").click();
     cy.get('[name="current_password"]').type("Paata2026");
@@ -55,8 +55,7 @@ describe("template spec", () => {
 
   //    კოდი დაწერილია საწყისი პაროლის დასაბრუნებლად
 
-  it("Return Old Password", () => {
-    cy.visit("https://automationteststore.com");
+  it.only("Return Old Password", () => {
     cy.login_for_Old_Pass("Paata", "Paata12345");
     cy.get(".side_account_list > :nth-child(4) > a").click();
     cy.get('[name="current_password"]').type("Paata12345");
