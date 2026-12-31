@@ -1,0 +1,13 @@
+{
+  "CorrectCredentials": {
+    "name": "Paata",
+    "email": "Paata@Test",
+    "password": "Test123"
+  },
+
+  "inCorrectCredentials": {
+    "name": "PaataS",
+    "email": "Paata@Wrong",
+    "password": "Test123Wrong"
+  }
+}

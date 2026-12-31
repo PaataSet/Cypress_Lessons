@@ -14,4 +14,7 @@
 // ***********************************************************
 
 // Import commands.js using ES2015 syntax:
-import './commands'
+
+import "./commands";
+import "./HomeWork_Commands";
+import "./HomeWork_CY-3_Commands";
